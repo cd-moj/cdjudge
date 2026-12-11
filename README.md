@@ -266,3 +266,7 @@ sem `test_cpus`) = comportamento de sempre. Guia do autor: `mojtools/docs/proble
 
 O cluster síncrono (`root-daemon*`/`job-receiveitor*` via `nc` + `sistema_escalonador/` master
 `:27000`) foi **removido** — o modelo pull o substituiu. Histórico: `cdmoj/server/judge-gw/PULL.md`.
+
+## Licença
+
+GNU General Public License, versão 2 (GPL-2.0-only). O texto completo está em [LICENSE](LICENSE).
